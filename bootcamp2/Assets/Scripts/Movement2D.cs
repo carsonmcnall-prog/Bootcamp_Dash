@@ -94,5 +94,11 @@ public class Movement2D : MonoBehaviour
         rb.velocity = new Vector2(rb.velocity.x, jumpForce); // Sets the y velocity of the player to the jumpforce. Preserves the x velocity.
 
     }
+
+    public void Doddger(float boost)
+    {
+        Debug.Log("dodge");
+        moveSpeed += boost;
+    }
     #endregion
 }
